@@ -65,6 +65,7 @@ Welcome to the definitive curated ecosystem guide to **managed file transfer (MF
 | **[Couchdrop](https://couchdrop.io/)** 🛋️ | Couchdrop | **Private (Venture Backed)** | **$25/month** (Starter plan) | **7-day free trial** | **Cloud SFTP gateway** — **SFTP, FTPS, FTP, and SCP** . **Connects to S3, Azure Blob, Google Drive, and more** . **The most storage-agnostic SFTP gateway** . 🛋️ |
 | **[SFTP To Go](https://sftptogo.com/)** 🟡 | SFTP To Go | **Private (Bootstrapped)** | **$19/month** (Basic plan) | **7-day free trial** | **Heroku-native SFTP service** — **SFTP, FTPS, and S3 backend** . **Simple setup with automated key rotation** . **The simplest SFTP platform for Heroku** . 🟡 |
 | **[Thorn SFTP Gateway](https://thorntech.com/sftp-gateway/)** 📦 | Thorn Technologies | **Private (Niche SMB)** | **$0.08/hour** (Standard BYOL/Marketplace) | **30-day free trial (AWS/Azure Marketplaces)** | **SFTP gateway for cloud storage** — **SFTP, FTPS, and FTP access to S3, Azure, and GCP** . **The most cloud-native SFTP gateway** . 📦 |
+| **[FileFeed](https://www.filefeed.io/)** | FileFeed | **Private** | **$29/month** (Team plan, 5 SFTP logins) | **Free plan: 1 SFTP login, 1 GB storage, no time limit** | **Hosted SFTP for files from clients** — **SFTP only, no FTP or FTPS** . **A login and a private folder for each client** . **REST API, signed webhooks and an MCP server** . |
 
 ---
 
